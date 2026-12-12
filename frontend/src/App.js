@@ -32,24 +32,24 @@ function App(){
 
   function send(){
     setstatus(true)
-    axios.post("https://bulkmail-ps34.onrender.com/sendemail", {
+   axios.post("https://bulk-mail-rc3p.vercel.app/", {
   msg: msg,
   emailList: emailList,
 })
-    .then(function(data){
-      if(data.data === true){
-        alert("Email sent Successfully")
-        setstatus(false)
-      }
-      else{
-        alert("Failed")
-        setstatus(false)
-      }
-    })
-    .catch(function(){
-      alert("Failed")
-      setstatus(false)
-    })
+.then(function(data){
+  if(data.data === true){
+    alert("Email sent Successfully");
+    setstatus(false);
+  }
+  else{
+    alert("Failed");
+    setstatus(false);
+  }
+})
+.catch(function(){
+  alert("Failed");
+  setstatus(false);
+})
   }
 
   return(
