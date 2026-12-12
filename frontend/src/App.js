@@ -32,7 +32,7 @@ function App(){
 
   function send(){
     setstatus(true)
-   axios.post("https://bulk-mail-rc3p.vercel.app/", {
+   axios.post("https://bulk-mail-rc3p.vercel.app/sendmail", {
   msg: msg,
   emailList: emailList,
 })
