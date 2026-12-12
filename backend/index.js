@@ -86,6 +86,10 @@ for(var i =0; i<emailList.length; i++){
 
    
 
-app.listen(5000, function(){
-    console.log("server started...")
-})
+if (require.main === module) {
+  app.listen(5000, function () {
+    console.log("server started...");
+  });
+}
+
+module.exports = app;
